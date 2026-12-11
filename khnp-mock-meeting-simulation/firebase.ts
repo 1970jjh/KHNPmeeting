@@ -2,7 +2,8 @@ import { initializeApp } from 'firebase/app';
 import { getDatabase, ref, set, get, onValue, push, remove, update, child, runTransaction, DatabaseReference } from 'firebase/database';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBxVo6js70ZSSb-W8Qo77tbcM63EHJ6f0o",
+  // 키를 저장소에 직접 적지 않습니다. Vercel 환경변수 VITE_FIREBASE_API_KEY 에 등록하세요.
+  apiKey: (import.meta as any).env.VITE_FIREBASE_API_KEY || '',
   authDomain: "khnpmeeting-7e554.firebaseapp.com",
   projectId: "khnpmeeting-7e554",
   storageBucket: "khnpmeeting-7e554.firebasestorage.app",
